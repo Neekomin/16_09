@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check-in Hotel Fictício</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Check-in do Hóspede</h1>
+        <form id="checkinForm">
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="quarto">Número do Quarto:</label>
+                <input type="number" id="quarto" name="quarto" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="entrada">Data de Entrada:</label>
+                <input type="date" id="entrada" name="entrada" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="saida">Data de Saída:</label>
+                <input type="date" id="saida" name="saida" required>
+            </div>
+            
+            <button type="submit">Fazer Check-in</button>
+        </form>
+
+        <div id="mensagem" class="hidden">
+            <h2>Check-in Realizado com Sucesso!</h2>
+            <p>Detalhes da Reserva:</p>
+            <ul id="detalhesReserva">
+                </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
